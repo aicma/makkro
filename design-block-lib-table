@@ -12,4 +12,5 @@
   (lib (name "MX_Solderable.pretty")(type "KiCad")(uri "${KIPRJMOD}/MX_V2/MX_Solderable.pretty")(options "")(descr ""))
   (lib (name "Switch_Misc.pretty")(type "KiCad")(uri "${KIPRJMOD}/MX_V2/Switch_Misc.pretty")(options "")(descr ""))
   (lib (name "Template.pretty")(type "KiCad")(uri "${KIPRJMOD}/MX_V2/Template.pretty")(options "")(descr ""))
+  (lib (name "SW-Adafruit.pretty")(type "KiCad")(uri "${KIPRJMOD}/KiCAD-Libraries/SW-Adafruit.pretty")(options "")(descr ""))
 )

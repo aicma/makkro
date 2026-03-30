@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "SW-Adafruit")(type "KiCad")(uri "${KIPRJMOD}/KiCAD-Libraries/SW-Adafruit.kicad_sym")(options "")(descr ""))
+)

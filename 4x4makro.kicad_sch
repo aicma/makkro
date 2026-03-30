@@ -815,59 +815,27 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MCU_Module:RaspberryPi_Pico"
-			(pin_names
-				(offset 0.762)
-			)
+		(symbol "SW-Adafruit:KB2040-5302"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "A"
-				(at -19.05 35.56 0)
+				(at -5.08 17.78 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "RaspberryPi_Pico"
-				(at 7.62 35.56 0)
+			(property "Value" ""
+				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" "Module:RaspberryPi_Pico_Common_Unspecified"
-				(at 0 -46.99 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf"
-				(at 0 -49.53 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Versatile and inexpensive microcontroller module powered by RP2040 dual-core Arm Cortex-M0+ processor up to 133 MHz, 264kB SRAM, 2MB QSPI flash; also supports Raspberry Pi Pico 2"
-				(at 0 -52.07 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "RP2350A M33 RISC-V Hazard3 usb"
+			(property "Footprint" "Package_DIP:DIP-26_W15.24mm_Socket"
 				(at 0 0 0)
 				(effects
 					(font
@@ -876,7 +844,16 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "RaspberryPi?Pico?Common* RaspberryPi?Pico?SMD*"
+			(property "Datasheet" "https://learn.adafruit.com/adafruit-kb2040/pinouts"
+				(at -2.032 21.59 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -885,122 +862,31 @@
 					(hide yes)
 				)
 			)
-			(symbol "RaspberryPi_Pico_0_1"
+			(property "ki_keywords" "2040 keyboard adafruit"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "KB2040-5302_1_1"
 				(rectangle
-					(start -19.05 34.29)
-					(end 19.05 -31.75)
+					(start -11.43 16.51)
+					(end 11.43 -16.51)
 					(stroke
-						(width 0.254)
-						(type default)
+						(width 0)
+						(type solid)
 					)
 					(fill
 						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy -5.08 34.29) (xy -3.81 33.655) (xy -3.81 31.75) (xy -3.175 31.75)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.429 32.766) (xy -3.429 33.02) (xy -3.175 33.02) (xy -3.175 30.48) (xy -2.921 30.48) (xy -2.921 30.734)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.175 31.75) (xy -1.905 33.02) (xy -1.905 30.48) (xy -3.175 31.75)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 34.29) (xy -1.27 33.655) (xy -1.27 31.75) (xy -1.905 31.75)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -31.75) (xy 1.27 -31.115) (xy 1.27 -24.13) (xy 18.415 -24.13) (xy 19.05 -22.86)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "RaspberryPi_Pico_1_1"
-				(pin passive line
-					(at -22.86 22.86 0)
-					(length 3.81)
-					(name "RUN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "30"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "~{RESET}" passive line)
-				)
-				(pin passive line
-					(at -22.86 20.32 0)
-					(length 3.81)
-					(name "3V3_EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "37"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "~{3V3_DISABLE}" passive line)
-				)
 				(pin bidirectional line
-					(at -22.86 15.24 0)
-					(length 3.81)
-					(name "GPIO0"
+					(at -13.97 15.24 0)
+					(length 2.54)
+					(name "D+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1014,16 +900,11 @@
 							)
 						)
 					)
-					(alternate "I2C0_SDA" bidirectional line)
-					(alternate "PWM0_A" output line)
-					(alternate "SPI0_RX" input line)
-					(alternate "UART0_TX" output line)
-					(alternate "USB_OVCUR_DET" input line)
 				)
-				(pin bidirectional line
-					(at -22.86 12.7 0)
-					(length 3.81)
-					(name "GPIO1"
+				(pin output line
+					(at -13.97 12.7 0)
+					(length 2.54)
+					(name "TX"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1037,16 +918,47 @@
 							)
 						)
 					)
-					(alternate "I2C0_SCL" bidirectional clock)
-					(alternate "PWM0_B" bidirectional line)
-					(alternate "UART0_RX" input line)
-					(alternate "USB_VBUS_DET" passive line)
-					(alternate "~{SPI0_CSn}" bidirectional line)
+					(alternate "D0" bidirectional line)
+					(alternate "GPIO0" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM0A" output line)
+					(alternate "SDA0" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI0_RX" input line)
+					(alternate "UART0_TX" output line)
 				)
-				(pin bidirectional line
-					(at -22.86 10.16 0)
-					(length 3.81)
-					(name "GPIO2"
+				(pin input line
+					(at -13.97 10.16 0)
+					(length 2.54)
+					(name "RX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "D1" bidirectional line)
+					(alternate "GPIO1" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" input line)
+					(alternate "PWM0B" output line)
+					(alternate "SCL0" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI0_~{CS}" output line)
+					(alternate "UART0_RX" input line)
+				)
+				(pin power_in line
+					(at -13.97 7.62 0)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1060,16 +972,11 @@
 							)
 						)
 					)
-					(alternate "I2C1_SDA" bidirectional line)
-					(alternate "PWM1_A" output line)
-					(alternate "SPI0_SCK" bidirectional clock)
-					(alternate "UART0_CTS" input line)
-					(alternate "USB_VBUS_EN" output line)
 				)
-				(pin bidirectional line
-					(at -22.86 7.62 0)
-					(length 3.81)
-					(name "GPIO3"
+				(pin power_in line
+					(at -13.97 5.08 0)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1083,16 +990,11 @@
 							)
 						)
 					)
-					(alternate "I2C1_SCL" bidirectional clock)
-					(alternate "PWM1_B" bidirectional line)
-					(alternate "SPI0_TX" output line)
-					(alternate "UART0_RTS" output line)
-					(alternate "USB_OVCUR_DET" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 5.08 0)
-					(length 3.81)
-					(name "GPIO4"
+					(at -13.97 2.54 0)
+					(length 2.54)
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1106,16 +1008,20 @@
 							)
 						)
 					)
-					(alternate "I2C0_SDA" bidirectional line)
-					(alternate "PWM2_A" output line)
-					(alternate "SPI0_RX" input line)
-					(alternate "UART1_TX" output line)
-					(alternate "USB_VBUS_DET" input line)
+					(alternate "D2" bidirectional line)
+					(alternate "GPIO2" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM1A" output line)
+					(alternate "SDA1" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI0_SCK" output line)
+					(alternate "UART0_~{CTS}" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -22.86 2.54 0)
-					(length 3.81)
-					(name "GPIO5"
+					(at -13.97 0 0)
+					(length 2.54)
+					(name "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1129,16 +1035,47 @@
 							)
 						)
 					)
-					(alternate "I2C0_SCL" bidirectional clock)
-					(alternate "PWM2_B" bidirectional line)
-					(alternate "UART1_RX" input line)
-					(alternate "USB_VBUS_EN" output line)
-					(alternate "~{SPI0_CSn}" bidirectional line)
+					(alternate "D3" bidirectional line)
+					(alternate "GPIO3" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM1B" output line)
+					(alternate "SCL1" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI0_TX" output line)
+					(alternate "UART0_~{RTS}" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -22.86 0 0)
-					(length 3.81)
-					(name "GPIO6"
+					(at -13.97 -2.54 0)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "D4" bidirectional line)
+					(alternate "GPIO4" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM2A" output line)
+					(alternate "SDA0" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI0_RX" input line)
+					(alternate "UART1_TX" output line)
+				)
+				(pin bidirectional line
+					(at -13.97 -5.08 0)
+					(length 2.54)
+					(name "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1152,16 +1089,20 @@
 							)
 						)
 					)
-					(alternate "I2C1_SDA" bidirectional line)
-					(alternate "PWM3_A" output line)
-					(alternate "SPI0_SCK" bidirectional clock)
-					(alternate "UART1_CTS" input line)
-					(alternate "USB_OVCUR_DET" input line)
+					(alternate "D5" bidirectional line)
+					(alternate "GPIO5" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM2B" output line)
+					(alternate "SCL0" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI0_~{CS}" output line)
+					(alternate "UART1_RX" input line)
 				)
 				(pin bidirectional line
-					(at -22.86 -2.54 0)
-					(length 3.81)
-					(name "GPIO7"
+					(at -13.97 -7.62 0)
+					(length 2.54)
+					(name "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1175,16 +1116,20 @@
 							)
 						)
 					)
-					(alternate "I2C1_SCL" bidirectional clock)
-					(alternate "PWM3_B" bidirectional line)
-					(alternate "SPI0_TX" output line)
-					(alternate "UART1_RTS" output line)
-					(alternate "USB_VBUS_DET" input line)
+					(alternate "D6" bidirectional line)
+					(alternate "GPIO6" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM3A" output line)
+					(alternate "SDA1" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI0_SCK" output line)
+					(alternate "UART1_~{CTS}" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -22.86 -5.08 0)
-					(length 3.81)
-					(name "GPIO8"
+					(at -13.97 -10.16 0)
+					(length 2.54)
+					(name "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1198,16 +1143,20 @@
 							)
 						)
 					)
-					(alternate "I2C0_SDA" bidirectional line)
-					(alternate "PWM4_A" output line)
-					(alternate "SPI1_RX" input line)
-					(alternate "UART1_TX" output line)
-					(alternate "USB_VBUS_EN" output line)
+					(alternate "D7" bidirectional line)
+					(alternate "GPIO7" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM3B" output line)
+					(alternate "SCL1" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI0_TX" output line)
+					(alternate "UART1_~{RTS}" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -22.86 -7.62 0)
-					(length 3.81)
-					(name "GPIO9"
+					(at -13.97 -12.7 0)
+					(length 2.54)
+					(name "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1221,193 +1170,20 @@
 							)
 						)
 					)
-					(alternate "I2C0_SCL" bidirectional clock)
-					(alternate "PWM4_B" bidirectional line)
-					(alternate "UART1_RX" input line)
-					(alternate "USB_OVCUR_DET" input line)
-					(alternate "~{SPI1_CSn}" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -22.86 -10.16 0)
-					(length 3.81)
-					(name "GPIO10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "I2C1_SDA" bidirectional line)
-					(alternate "PWM5_A" output line)
-					(alternate "SPI1_SCK" bidirectional clock)
-					(alternate "UART1_CTS" input line)
-					(alternate "USB_VBUS_DET" input line)
-				)
-				(pin bidirectional line
-					(at -22.86 -12.7 0)
-					(length 3.81)
-					(name "GPIO11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "I2C1_SCL" bidirectional clock)
-					(alternate "PWM5_B" bidirectional line)
-					(alternate "SPI1_TX" output line)
-					(alternate "UART1_RTS" output line)
-					(alternate "USB_VBUS_EN" output line)
-				)
-				(pin bidirectional line
-					(at -22.86 -15.24 0)
-					(length 3.81)
-					(name "GPIO12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "I2C0_SDA" bidirectional line)
-					(alternate "PWM6_A" output line)
+					(alternate "D8" bidirectional line)
+					(alternate "GPIO8" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM4A" output line)
+					(alternate "SDA0" bidirectional line)
+					(alternate "SIO" bidirectional line)
 					(alternate "SPI1_RX" input line)
-					(alternate "UART0_TX" output line)
-					(alternate "USB_OVCUR_DET" input line)
+					(alternate "UART1_TX" output line)
 				)
 				(pin bidirectional line
-					(at -22.86 -17.78 0)
-					(length 3.81)
-					(name "GPIO13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "I2C0_SCL" bidirectional clock)
-					(alternate "PWM6_B" bidirectional line)
-					(alternate "UART0_RX" input line)
-					(alternate "USB_VBUS_DET" input line)
-					(alternate "~{SPI1_CSn}" bidirectional line)
-				)
-				(pin bidirectional line
-					(at -22.86 -20.32 0)
-					(length 3.81)
-					(name "GPIO14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "I2C1_SDA" bidirectional line)
-					(alternate "PWM7_A" output line)
-					(alternate "SPI1_SCK" bidirectional clock)
-					(alternate "UART0_CTS" input line)
-					(alternate "USB_VBUS_EN" output line)
-				)
-				(pin bidirectional line
-					(at -22.86 -22.86 0)
-					(length 3.81)
-					(name "GPIO15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "I2C1_SCL" bidirectional clock)
-					(alternate "PWM7_B" bidirectional line)
-					(alternate "SPI1_TX" output line)
-					(alternate "UART0_RTS" output line)
-					(alternate "USB_OVCUR_DET" input line)
-				)
-				(pin power_in line
-					(at -5.08 38.1 270)
-					(length 3.81)
-					(name "VSYS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "39"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "VSYS_OUT" power_out line)
-				)
-				(pin power_out line
-					(at 0 38.1 270)
-					(length 3.81)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "40"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "VBUS_IN" power_in line)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
+					(at -13.97 -15.24 0)
+					(length 2.54)
+					(name "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1421,19 +1197,27 @@
 							)
 						)
 					)
+					(alternate "D9" bidirectional line)
+					(alternate "GPIO9" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM4B" input line)
+					(alternate "SCL0" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI1_~{CS}" output line)
+					(alternate "UART1_RX" input line)
 				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
+				(pin bidirectional line
+					(at 13.97 15.24 180)
+					(length 2.54)
+					(name "D-"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "18"
+					(number "26"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1441,11 +1225,47 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
+				(pin power_out line
+					(at 13.97 12.7 180)
+					(length 2.54)
+					(name "RAW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "RAW_IN" power_in line)
+				)
+				(pin power_in line
+					(at 13.97 10.16 180)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 13.97 7.62 180)
+					(length 2.54)
+					(name "~{RST}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1460,127 +1280,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "28"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_out line
-					(at 0 -35.56 90)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "GND_IN" power_in line)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "38"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -35.56 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 5.08 38.1 270)
-					(length 3.81)
-					(name "3V3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "36"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 22.86 12.7 180)
-					(length 3.81)
-					(name "GPIO16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "I2C0_SDA" bidirectional line)
-					(alternate "PWM0_A" output line)
-					(alternate "SPI0_RX" input line)
-					(alternate "UART0_TX" output line)
-					(alternate "USB_VBUS_DET" input line)
-				)
-				(pin bidirectional line
-					(at 22.86 10.16 180)
-					(length 3.81)
-					(name "GPIO17"
+					(at 13.97 5.08 180)
+					(length 2.54)
+					(name "3V"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1594,241 +1297,226 @@
 							)
 						)
 					)
-					(alternate "I2C0_SCL" bidirectional clock)
-					(alternate "PWM0_B" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 13.97 2.54 180)
+					(length 2.54)
+					(name "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A3" bidirectional line)
+					(alternate "ADC3" input line)
+					(alternate "GPIO29" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM6B" output line)
+					(alternate "SCL0" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI1_~{CS}" output line)
 					(alternate "UART0_RX" input line)
-					(alternate "USB_VBUS_EN" output line)
-					(alternate "~{SPI0_CSn}" bidirectional line)
 				)
 				(pin bidirectional line
-					(at 22.86 7.62 180)
-					(length 3.81)
-					(name "GPIO18"
+					(at 13.97 0 180)
+					(length 2.54)
+					(name "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "24"
+					(number "20"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "I2C1_SDA" bidirectional line)
-					(alternate "PWM1_A" output line)
-					(alternate "SPI0_SCK" bidirectional clock)
-					(alternate "UART0_CTS" input line)
-					(alternate "USB_OVCUR_DET" input line)
-				)
-				(pin bidirectional line
-					(at 22.86 5.08 180)
-					(length 3.81)
-					(name "GPIO19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "25"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "I2C1_SCL" bidirectional clock)
-					(alternate "PWM1_B" bidirectional line)
-					(alternate "SPI0_TX" output line)
-					(alternate "UART0_RTS" output line)
-					(alternate "USB_VBUS_DET" input line)
-				)
-				(pin bidirectional line
-					(at 22.86 2.54 180)
-					(length 3.81)
-					(name "GPIO20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "26"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "CLOCK_GPIN0" input clock)
-					(alternate "I2C0_SDA" bidirectional line)
-					(alternate "PWM2_A" output line)
-					(alternate "SPI0_RX" input line)
-					(alternate "UART1_TX" output line)
-					(alternate "USB_VBUS_EN" output line)
-				)
-				(pin bidirectional line
-					(at 22.86 0 180)
-					(length 3.81)
-					(name "GPIO21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "27"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "CLOCK_GPOUT0" output clock)
-					(alternate "I2C0_SCL" bidirectional clock)
-					(alternate "PWM2_B" bidirectional line)
-					(alternate "UART1_RX" input line)
-					(alternate "USB_OVCUR_DET" input line)
-					(alternate "~{SPI0_CSn}" bidirectional line)
-				)
-				(pin bidirectional line
-					(at 22.86 -2.54 180)
-					(length 3.81)
-					(name "GPIO22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "29"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "CLOCK_GPIN1" input clock)
-					(alternate "I2C1_SDA" bidirectional line)
-					(alternate "PWM3_A" output line)
-					(alternate "SPI0_SCK" bidirectional clock)
-					(alternate "UART1_CTS" input line)
-					(alternate "USB_VBUS_DET" input line)
-				)
-				(pin power_in line
-					(at 22.86 -7.62 180)
-					(length 3.81)
-					(name "ADC_VREF"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "35"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 22.86 -12.7 180)
-					(length 3.81)
-					(name "GPIO26_ADC0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC0" input line)
-					(alternate "GPIO26" bidirectional line)
-					(alternate "I2C1_SDA" bidirectional line)
-					(alternate "PWM5_A" output line)
-					(alternate "SPI1_SCK" bidirectional clock)
-					(alternate "UART1_CTS" input line)
-					(alternate "USB_VBUS_EN" output line)
-				)
-				(pin bidirectional line
-					(at 22.86 -15.24 180)
-					(length 3.81)
-					(name "GPIO27_ADC1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "32"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(alternate "ADC1" input line)
-					(alternate "GPIO27" bidirectional line)
-					(alternate "I2C1_SCL" bidirectional clock)
-					(alternate "PWM5_B" bidirectional line)
-					(alternate "SPI1_TX" output line)
-					(alternate "UART1_RTS" output line)
-					(alternate "USB_OVCUR_DET" input line)
-				)
-				(pin bidirectional line
-					(at 22.86 -17.78 180)
-					(length 3.81)
-					(name "GPIO28_ADC2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "34"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
+					(alternate "A2" bidirectional line)
 					(alternate "ADC2" input line)
 					(alternate "GPIO28" bidirectional line)
-					(alternate "I2C0_SDA" bidirectional line)
-					(alternate "PWM6_A" output line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM6A" output line)
+					(alternate "SDA0" bidirectional line)
+					(alternate "SIO" bidirectional line)
 					(alternate "SPI1_RX" input line)
 					(alternate "UART0_TX" output line)
-					(alternate "USB_VBUS_DET" input line)
 				)
-				(pin power_out line
-					(at 22.86 -22.86 180)
-					(length 3.81)
-					(name "AGND"
+				(pin bidirectional line
+					(at 13.97 -2.54 180)
+					(length 2.54)
+					(name "A1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "33"
+					(number "19"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(alternate "GND" passive line)
+					(alternate "A1" bidirectional line)
+					(alternate "ADC1" input line)
+					(alternate "GPIO27" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM5B" output line)
+					(alternate "SCL1" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI1_RX" output line)
+					(alternate "UART1_~{RTS}" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 13.97 -5.08 180)
+					(length 2.54)
+					(name "A0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A0" bidirectional line)
+					(alternate "ADC0" input line)
+					(alternate "GPIO26" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM5A" output line)
+					(alternate "SDA1" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI1_SCK" output line)
+					(alternate "UART1_~{CTS}" bidirectional line)
+				)
+				(pin output line
+					(at 13.97 -7.62 180)
+					(length 2.54)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO18" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM1A" output line)
+					(alternate "SCK" output line)
+					(alternate "SDA1" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI0_SCK" output line)
+					(alternate "UART0_~{CTS}" bidirectional line)
+				)
+				(pin input line
+					(at 13.97 -10.16 180)
+					(length 2.54)
+					(name "MI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO20" bidirectional line)
+					(alternate "MISO" input line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM2A" output line)
+					(alternate "SDA0" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI0_RX" input line)
+					(alternate "UART1_TX" output line)
+				)
+				(pin output line
+					(at 13.97 -12.7 180)
+					(length 2.54)
+					(name "MO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO19" bidirectional line)
+					(alternate "MOSI" output line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM1B" output line)
+					(alternate "SCL1" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI0_TX" output line)
+					(alternate "UART0_~{RTS}" bidirectional line)
+				)
+				(pin bidirectional line
+					(at 13.97 -15.24 180)
+					(length 2.54)
+					(name "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "D10" bidirectional line)
+					(alternate "GPIO10" bidirectional line)
+					(alternate "PIO0" bidirectional line)
+					(alternate "PIO1" bidirectional line)
+					(alternate "PWM5A" output line)
+					(alternate "SDA1" bidirectional line)
+					(alternate "SIO" bidirectional line)
+					(alternate "SPI1_SCK" output line)
+					(alternate "UART1_~{CTS}" bidirectional line)
 				)
 			)
 			(embedded_fonts no)
@@ -2092,7 +1780,7 @@
 		(uuid "01cd94fe-68ae-4a99-a753-7251da74a2ec")
 	)
 	(junction
-		(at 207.01 43.18)
+		(at 146.05 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1e646935-aacc-4dd9-b76d-cbad42558408")
@@ -2104,19 +1792,19 @@
 		(uuid "25a13e64-21a6-4697-aa9c-2e6113c71541")
 	)
 	(junction
-		(at 226.06 111.76)
+		(at 214.63 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "309a8100-9f7f-4d06-9715-bdc78c35983b")
 	)
 	(junction
-		(at 191.77 137.16)
+		(at 240.03 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "36a5a63d-5c18-429d-ad5d-a0f19c7a7d07")
 	)
 	(junction
-		(at 201.93 55.88)
+		(at 158.75 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3c4a7669-6f03-4763-802a-c45d7c5e84c8")
@@ -2128,7 +1816,7 @@
 		(uuid "3dbb129f-232b-4479-9b6a-b01eb046721e")
 	)
 	(junction
-		(at 274.32 100.33)
+		(at 203.2 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4d028b26-6114-4050-b8e6-79725cd87025")
@@ -2140,7 +1828,7 @@
 		(uuid "50909776-9be1-44dd-9178-db4a1a0faaa5")
 	)
 	(junction
-		(at 207.01 74.93)
+		(at 177.8 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5336d300-739c-4012-abdd-d4fd030a00d5")
@@ -2152,13 +1840,13 @@
 		(uuid "56aa2975-6e5e-4b23-9003-a52511a79632")
 	)
 	(junction
-		(at 245.11 100.33)
+		(at 203.2 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5908fea5-1034-4579-9863-4de213c51c0b")
 	)
 	(junction
-		(at 245.11 74.93)
+		(at 177.8 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b703530-2e16-47a2-8814-8a57014e1368")
@@ -2194,13 +1882,13 @@
 		(uuid "82ee29b8-e72d-47ec-aed5-e1d419cc5e2f")
 	)
 	(junction
-		(at 207.01 100.33)
+		(at 203.2 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8800a690-7810-4c13-94ac-2f291e8385c9")
 	)
 	(junction
-		(at 274.32 43.18)
+		(at 146.05 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "899f7a7b-2733-47b1-830d-d9a9f788542b")
@@ -2218,7 +1906,7 @@
 		(uuid "8ce08caa-593e-45f9-af0e-a636200dc39b")
 	)
 	(junction
-		(at 226.06 137.16)
+		(at 240.03 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "90fae2c0-fea6-49c0-a413-bcdbb98b2ab0")
@@ -2236,13 +1924,13 @@
 		(uuid "b128bd01-787f-488d-ace7-8289e1828b5f")
 	)
 	(junction
-		(at 191.77 86.36)
+		(at 189.23 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b38139a3-4775-4ce8-81d7-8fa2c75720c2")
 	)
 	(junction
-		(at 236.22 55.88)
+		(at 158.75 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cb6fe23f-1def-4cd4-a742-41927c287d17")
@@ -2254,25 +1942,25 @@
 		(uuid "cc1c99ba-6ad0-4c81-bf83-f0c030f9987d")
 	)
 	(junction
-		(at 191.77 111.76)
+		(at 214.63 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cdb078eb-77b7-4945-b4b4-bade93f6b1bf")
 	)
 	(junction
-		(at 274.32 74.93)
+		(at 177.8 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cf5d5adc-69b9-4c5b-b1a6-90dc9811cbba")
 	)
 	(junction
-		(at 245.11 43.18)
+		(at 146.05 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3ee7eac-a5bf-4488-8418-36eaff892db3")
 	)
 	(junction
-		(at 226.06 86.36)
+		(at 189.23 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "da5e8b30-d5d7-45f9-8ea1-a82250d10f65")
@@ -2335,7 +2023,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 74.93) (xy 207.01 100.33)
+			(xy 177.8 95.25) (xy 203.2 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2345,7 +2033,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 137.16) (xy 226.06 137.16)
+			(xy 240.03 110.49) (xy 240.03 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2355,7 +2043,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 43.18) (xy 207.01 74.93)
+			(xy 146.05 95.25) (xy 177.8 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2385,7 +2073,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 137.16) (xy 259.08 133.35)
+			(xy 240.03 43.18) (xy 236.22 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2415,7 +2103,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 86.36) (xy 191.77 86.36)
+			(xy 189.23 120.65) (xy 189.23 110.49)
 		)
 		(stroke
 			(width 0)
@@ -2435,7 +2123,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 43.18) (xy 207.01 43.18)
+			(xy 146.05 100.33) (xy 146.05 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2505,7 +2193,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 74.93) (xy 274.32 74.93)
+			(xy 177.8 33.02) (xy 177.8 27.94)
 		)
 		(stroke
 			(width 0)
@@ -2565,7 +2253,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 35.56) (xy 207.01 43.18)
+			(xy 138.43 95.25) (xy 146.05 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2575,7 +2263,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 55.88) (xy 236.22 55.88)
+			(xy 158.75 33.02) (xy 158.75 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2585,7 +2273,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 55.88) (xy 236.22 55.88)
+			(xy 158.75 100.33) (xy 158.75 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2595,7 +2283,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 100.33) (xy 207.01 100.33)
+			(xy 203.2 100.33) (xy 203.2 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2625,7 +2313,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 55.88) (xy 201.93 55.88)
+			(xy 158.75 120.65) (xy 158.75 100.33)
 		)
 		(stroke
 			(width 0)
@@ -2635,7 +2323,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 34.29) (xy 274.32 43.18)
+			(xy 137.16 27.94) (xy 146.05 27.94)
 		)
 		(stroke
 			(width 0)
@@ -2655,7 +2343,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 100.33) (xy 207.01 125.73)
+			(xy 203.2 95.25) (xy 228.6 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2685,7 +2373,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 133.35) (xy 226.06 137.16)
+			(xy 236.22 76.2) (xy 240.03 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2695,7 +2383,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 35.56) (xy 245.11 43.18)
+			(xy 138.43 57.15) (xy 146.05 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2705,7 +2393,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 43.18) (xy 236.22 43.18)
+			(xy 146.05 57.15) (xy 146.05 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2745,7 +2433,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 86.36) (xy 226.06 86.36)
+			(xy 189.23 110.49) (xy 189.23 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2755,7 +2443,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 133.35) (xy 191.77 137.16)
+			(xy 236.22 110.49) (xy 240.03 110.49)
 		)
 		(stroke
 			(width 0)
@@ -2795,7 +2483,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 74.93) (xy 274.32 100.33)
+			(xy 177.8 27.94) (xy 203.2 27.94)
 		)
 		(stroke
 			(width 0)
@@ -2815,7 +2503,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 125.73) (xy 274.32 125.73)
+			(xy 228.6 33.02) (xy 228.6 27.94)
 		)
 		(stroke
 			(width 0)
@@ -2835,7 +2523,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 125.73) (xy 207.01 125.73)
+			(xy 228.6 100.33) (xy 228.6 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2845,7 +2533,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 107.95) (xy 226.06 111.76)
+			(xy 210.82 76.2) (xy 214.63 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2865,7 +2553,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 111.76) (xy 259.08 107.95)
+			(xy 214.63 43.18) (xy 210.82 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2875,7 +2563,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 82.55) (xy 226.06 86.36)
+			(xy 185.42 76.2) (xy 189.23 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2895,7 +2583,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 111.76) (xy 191.77 111.76)
+			(xy 214.63 120.65) (xy 214.63 110.49)
 		)
 		(stroke
 			(width 0)
@@ -2915,7 +2603,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 74.93) (xy 274.32 43.18)
+			(xy 177.8 27.94) (xy 146.05 27.94)
 		)
 		(stroke
 			(width 0)
@@ -2925,7 +2613,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 111.76) (xy 226.06 111.76)
+			(xy 214.63 110.49) (xy 214.63 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2945,7 +2633,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 100.33) (xy 245.11 74.93)
+			(xy 203.2 57.15) (xy 177.8 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2965,7 +2653,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 100.33) (xy 245.11 100.33)
+			(xy 203.2 66.04) (xy 203.2 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2975,7 +2663,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 86.36) (xy 259.08 82.55)
+			(xy 189.23 43.18) (xy 185.42 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2985,7 +2673,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 107.95) (xy 191.77 111.76)
+			(xy 210.82 110.49) (xy 214.63 110.49)
 		)
 		(stroke
 			(width 0)
@@ -2995,7 +2683,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 111.76) (xy 259.08 111.76)
+			(xy 214.63 76.2) (xy 214.63 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3025,7 +2713,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 74.93) (xy 207.01 74.93)
+			(xy 177.8 100.33) (xy 177.8 95.25)
 		)
 		(stroke
 			(width 0)
@@ -3035,7 +2723,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 100.33) (xy 245.11 125.73)
+			(xy 203.2 57.15) (xy 228.6 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3045,7 +2733,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 125.73) (xy 245.11 125.73)
+			(xy 228.6 66.04) (xy 228.6 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3075,7 +2763,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 43.18) (xy 269.24 43.18)
+			(xy 146.05 27.94) (xy 146.05 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3095,7 +2783,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 100.33) (xy 274.32 100.33)
+			(xy 203.2 33.02) (xy 203.2 27.94)
 		)
 		(stroke
 			(width 0)
@@ -3145,7 +2833,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 82.55) (xy 191.77 86.36)
+			(xy 185.42 110.49) (xy 189.23 110.49)
 		)
 		(stroke
 			(width 0)
@@ -3175,7 +2863,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 137.16) (xy 259.08 137.16)
+			(xy 240.03 76.2) (xy 240.03 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3185,7 +2873,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 125.73) (xy 274.32 100.33)
+			(xy 228.6 27.94) (xy 203.2 27.94)
 		)
 		(stroke
 			(width 0)
@@ -3215,7 +2903,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 86.36) (xy 259.08 86.36)
+			(xy 189.23 76.2) (xy 189.23 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3225,7 +2913,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 74.93) (xy 245.11 74.93)
+			(xy 177.8 66.04) (xy 177.8 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3235,7 +2923,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 137.16) (xy 191.77 137.16)
+			(xy 240.03 120.65) (xy 240.03 110.49)
 		)
 		(stroke
 			(width 0)
@@ -3265,7 +2953,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 74.93) (xy 245.11 43.18)
+			(xy 177.8 57.15) (xy 146.05 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3305,7 +2993,7 @@
 	)
 	(global_label "RE1A"
 		(shape input)
-		(at 186.69 43.18 180)
+		(at 146.05 115.57 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3315,7 +3003,73 @@
 		)
 		(uuid "1253fb9c-0882-4ba9-9c46-6cdd7968feec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 178.9877 43.18 0)
+			(at 146.05 123.2723 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RE2A"
+		(shape input)
+		(at 67.31 68.58 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "135d7938-0a8b-4c2c-80de-4bc7c70c8b59")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.6077 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RE3A"
+		(shape input)
+		(at 67.31 63.5 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1a226fb8-e6b6-4241-bc84-b47c1b00656d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.6077 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RE1A"
+		(shape input)
+		(at 67.31 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1daaeae4-d260-403d-971c-799104e2f05c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.6077 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3327,7 +3081,7 @@
 	)
 	(global_label "ROW3"
 		(shape input)
-		(at 181.61 111.76 180)
+		(at 214.63 120.65 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3337,7 +3091,7 @@
 		)
 		(uuid "219c6e2a-df4c-4719-8b12-161920fce4e6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.3634 111.76 0)
+			(at 214.63 128.8966 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3349,29 +3103,51 @@
 	)
 	(global_label "COL3"
 		(shape input)
-		(at 274.32 35.56 90)
+		(at 138.43 27.94 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "23524ffb-7566-4ffd-9cf9-69ec50ac88ee")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 27.7367 90)
+			(at 130.6067 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "COL1"
+		(shape input)
+		(at 67.31 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "28f01296-4ef0-41f8-b980-86e199e6e0e1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.4867 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
 	)
 	(global_label "ROW4"
 		(shape input)
-		(at 181.61 137.16 180)
+		(at 240.03 120.65 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3381,7 +3157,7 @@
 		)
 		(uuid "2f68c030-02ce-4d85-b763-8309589f4b6b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.3634 137.16 0)
+			(at 240.03 128.8966 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3393,7 +3169,7 @@
 	)
 	(global_label "ROW2"
 		(shape input)
-		(at 181.61 86.36 180)
+		(at 189.23 120.65 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3403,7 +3179,7 @@
 		)
 		(uuid "37b1fa7c-148b-4b21-ac2d-16abbd017389")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.3634 86.36 0)
+			(at 189.23 128.8966 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3437,7 +3213,73 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 220.98 45.72 180)
+		(at 67.31 58.42 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "393e7040-a8df-4351-a095-73a6c8181625")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.4543 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "COL2"
+		(shape input)
+		(at 67.31 73.66 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "409b41f5-2dc3-45c3-912f-70de90f3df85")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.4867 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "VCC"
+		(shape input)
+		(at 95.25 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "49543fda-d859-4764-98f5-280d36ea7fb2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.8638 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 148.59 81.28 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3447,7 +3289,7 @@
 		)
 		(uuid "5cc6a13f-c382-4472-8348-4fc633881ff3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 214.1243 45.72 0)
+			(at 148.59 88.1357 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3459,7 +3301,7 @@
 	)
 	(global_label "RE3A"
 		(shape input)
-		(at 254 43.18 180)
+		(at 146.05 48.26 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3469,51 +3311,7 @@
 		)
 		(uuid "6a4d4afd-e65b-413b-b714-db90d76cee73")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 246.2977 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "RE3B"
-		(shape input)
-		(at 254 48.26 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "76afda74-780e-4a6d-a00e-d23165032daa")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 246.1163 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "RE2B"
-		(shape input)
-		(at 220.98 48.26 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "77c9b403-4028-49cc-a2e1-ba54f42d5cce")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 213.0963 48.26 0)
+			(at 146.05 55.9623 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3525,7 +3323,73 @@
 	)
 	(global_label "ROW1"
 		(shape input)
-		(at 181.61 55.88 180)
+		(at 95.25 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b79ee3a-8fad-4ab6-b6aa-ab77296bcc78")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 103.4966 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RE3B"
+		(shape input)
+		(at 151.13 48.26 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "76afda74-780e-4a6d-a00e-d23165032daa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 151.13 56.1437 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RE2B"
+		(shape input)
+		(at 151.13 81.28 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "77c9b403-4028-49cc-a2e1-ba54f42d5cce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 151.13 89.1637 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW1"
+		(shape input)
+		(at 158.75 120.65 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3535,7 +3399,73 @@
 		)
 		(uuid "81887258-bca3-495f-a7f7-0589edc1f43e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.3634 55.88 0)
+			(at 158.75 128.8966 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW3"
+		(shape input)
+		(at 95.25 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "83941c0a-aa4e-486b-9410-41a8e1fe3fff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 103.4966 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RE1B"
+		(shape input)
+		(at 67.31 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9066b7de-2727-4abd-9eef-a71fba874de8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.4263 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RE2B"
+		(shape input)
+		(at 67.31 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a19fe1a0-83c3-41e8-9f0f-d983f52290df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.4263 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3547,7 +3477,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 254 45.72 180)
+		(at 148.59 48.26 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3557,7 +3487,7 @@
 		)
 		(uuid "a4f7c748-bebe-4326-a4d9-b0a868fe5fb4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 247.1443 45.72 0)
+			(at 148.59 55.1157 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3567,9 +3497,31 @@
 			)
 		)
 	)
+	(global_label "LED_CTRL"
+		(shape input)
+		(at 95.25 78.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a54cd40c-8f98-4050-bfd5-f0d8a0878d21")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 107.1856 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "GND"
 		(shape input)
-		(at 186.69 45.72 180)
+		(at 148.59 115.57 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3579,7 +3531,7 @@
 		)
 		(uuid "afabba8e-a3d4-49cf-940f-6ef474430c0d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.8343 45.72 0)
+			(at 148.59 122.4257 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3591,7 +3543,7 @@
 	)
 	(global_label "RE1B"
 		(shape input)
-		(at 186.69 48.26 180)
+		(at 151.13 115.57 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3601,7 +3553,7 @@
 		)
 		(uuid "bce6330d-77e2-43dc-b2a6-9866043dc62a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 178.8063 48.26 0)
+			(at 151.13 123.4537 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3633,9 +3585,9 @@
 			)
 		)
 	)
-	(global_label "COL2"
+	(global_label "ROW2"
 		(shape input)
-		(at 245.11 35.56 90)
+		(at 95.25 68.58 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3643,9 +3595,9 @@
 			)
 			(justify left)
 		)
-		(uuid "e964f731-b09d-46a8-a153-ab191eaef144")
+		(uuid "d68460b2-85df-43d0-b0d1-04578bcf9a69")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 245.11 27.7367 90)
+			(at 103.4966 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3655,9 +3607,75 @@
 			)
 		)
 	)
+	(global_label "RE3B"
+		(shape input)
+		(at 67.31 66.04 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d8e2aad4-b662-4cca-9605-b8521411f510")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.4263 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "COL3"
+		(shape input)
+		(at 95.25 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df101d41-f614-4726-a97b-8d2b8673482d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 103.0733 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "COL2"
+		(shape input)
+		(at 138.43 57.15 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e964f731-b09d-46a8-a153-ab191eaef144")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.6067 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "RE2A"
 		(shape input)
-		(at 220.98 43.18 180)
+		(at 146.05 81.28 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3667,7 +3685,7 @@
 		)
 		(uuid "ea8125bf-b420-4370-84af-006a4a06eb9d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 213.2777 43.18 0)
+			(at 146.05 88.9823 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3679,7 +3697,29 @@
 	)
 	(global_label "COL1"
 		(shape input)
-		(at 207.01 35.56 90)
+		(at 138.43 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f02fb335-5fb4-424d-99d8-188b4a0025d5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.6067 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW4"
+		(shape input)
+		(at 95.25 73.66 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3687,9 +3727,9 @@
 			)
 			(justify left)
 		)
-		(uuid "f02fb335-5fb4-424d-99d8-188b4a0025d5")
+		(uuid "f7c9040b-ec16-44db-94fa-6baddba628ba")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 207.01 27.7367 90)
+			(at 103.4966 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3701,7 +3741,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 226.06 78.74 90)
+		(at 181.61 76.2 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3710,7 +3750,7 @@
 		(fields_autoplaced yes)
 		(uuid "014daa21-4942-421c-8187-e6463484c3bd")
 		(property "Reference" "D5"
-			(at 228.6 77.4699 90)
+			(at 180.3399 73.66 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3719,7 +3759,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 228.6 80.0099 90)
+			(at 182.8799 73.66 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3728,7 +3768,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 230.505 78.74 0)
+			(at 181.61 71.755 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3737,7 +3777,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 226.06 78.74 0)
+			(at 181.61 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3746,7 +3786,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 226.06 78.74 0)
+			(at 181.61 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3755,7 +3795,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 226.06 78.74 0)
+			(at 181.61 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3764,7 +3804,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 226.06 78.74 0)
+			(at 181.61 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3813,7 +3853,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprint-Library:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "SW-Adafruit:LED_SK6812MINI-E_REVERSE_MOUNT_3.2x2.8mm_P1.09mm"
 			(at 91.44 167.64 0)
 			(effects
 				(font
@@ -3930,7 +3970,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 191.77 129.54 90)
+		(at 232.41 110.49 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3939,7 +3979,7 @@
 		(fields_autoplaced yes)
 		(uuid "0b8a5640-2195-499d-bb3a-4f1cd7581b0d")
 		(property "Reference" "D10"
-			(at 194.31 128.2699 90)
+			(at 231.1399 107.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3948,7 +3988,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 194.31 130.8099 90)
+			(at 233.6799 107.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3957,7 +3997,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 196.215 129.54 0)
+			(at 232.41 106.045 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3966,7 +4006,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 191.77 129.54 0)
+			(at 232.41 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3975,7 +4015,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 191.77 129.54 0)
+			(at 232.41 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3984,7 +4024,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 191.77 129.54 0)
+			(at 232.41 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3993,7 +4033,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 191.77 129.54 0)
+			(at 232.41 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4018,7 +4058,7 @@
 	)
 	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
-		(at 261.62 45.72 0)
+		(at 148.59 40.64 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4027,7 +4067,7 @@
 		(fields_autoplaced yes)
 		(uuid "0dea1d41-1fbd-4240-9e1a-19661e929284")
 		(property "Reference" "SW12"
-			(at 261.62 35.56 0)
+			(at 138.43 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4035,7 +4075,7 @@
 			)
 		)
 		(property "Value" "RotaryEncoder_Switch"
-			(at 261.62 38.1 0)
+			(at 140.97 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4043,7 +4083,7 @@
 			)
 		)
 		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC12E-Switch_Vertical_H20mm"
-			(at 257.81 41.656 0)
+			(at 144.526 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4052,7 +4092,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 261.62 39.116 0)
+			(at 141.986 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4061,7 +4101,7 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 261.62 45.72 0)
+			(at 148.59 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4119,7 +4159,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprint-Library:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "SW-Adafruit:LED_SK6812MINI-E_REVERSE_MOUNT_3.2x2.8mm_P1.09mm"
 			(at 91.44 189.23 0)
 			(effects
 				(font
@@ -4171,7 +4211,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 226.06 104.14 90)
+		(at 207.01 76.2 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4180,7 +4220,7 @@
 		(fields_autoplaced yes)
 		(uuid "257256a9-5207-42ad-975a-82d0e867555b")
 		(property "Reference" "D8"
-			(at 228.6 102.8699 90)
+			(at 205.7399 73.66 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4189,7 +4229,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 228.6 105.4099 90)
+			(at 208.2799 73.66 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4198,7 +4238,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 230.505 104.14 0)
+			(at 207.01 71.755 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4207,7 +4247,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 226.06 104.14 0)
+			(at 207.01 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4216,7 +4256,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 226.06 104.14 0)
+			(at 207.01 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4225,7 +4265,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 226.06 104.14 0)
+			(at 207.01 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4234,7 +4274,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 226.06 104.14 0)
+			(at 207.01 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4259,7 +4299,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 264.16 125.73 0)
+		(at 228.6 38.1 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4268,7 +4308,7 @@
 		(fields_autoplaced yes)
 		(uuid "32aafc5e-16a5-462d-b363-e07d532690f3")
 		(property "Reference" "SW9"
-			(at 264.16 118.11 0)
+			(at 220.98 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4276,15 +4316,15 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 264.16 120.65 0)
+			(at 223.52 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V1_Plated_1.00u"
-			(at 264.16 120.65 0)
+		(property "Footprint" "Keebio-Parts:SW_choc_v1+v2_HS_CPG135001S30_1u"
+			(at 223.52 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4293,7 +4333,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 264.16 120.65 0)
+			(at 223.52 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4302,7 +4342,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 264.16 125.73 0)
+			(at 228.6 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4327,7 +4367,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 236.22 52.07 90)
+		(at 154.94 66.04 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4336,7 +4376,7 @@
 		(fields_autoplaced yes)
 		(uuid "41f4ff05-5464-4f9c-9edd-c492abac0352")
 		(property "Reference" "D2"
-			(at 238.76 50.7999 90)
+			(at 153.6699 63.5 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4345,7 +4385,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 238.76 53.3399 90)
+			(at 156.2099 63.5 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4354,7 +4394,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 240.665 52.07 0)
+			(at 154.94 61.595 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4363,7 +4403,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 236.22 52.07 0)
+			(at 154.94 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4372,7 +4412,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 236.22 52.07 0)
+			(at 154.94 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4381,7 +4421,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 236.22 52.07 0)
+			(at 154.94 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4390,7 +4430,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 236.22 52.07 0)
+			(at 154.94 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4439,7 +4479,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprint-Library:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "SW-Adafruit:LED_SK6812MINI-E_REVERSE_MOUNT_3.2x2.8mm_P1.09mm"
 			(at 69.85 144.78 0)
 			(effects
 				(font
@@ -4491,7 +4531,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 269.24 52.07 90)
+		(at 154.94 33.02 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4500,7 +4540,7 @@
 		(fields_autoplaced yes)
 		(uuid "5395e829-f91c-4fb9-be62-f5f6b2366da9")
 		(property "Reference" "D3"
-			(at 271.78 50.7999 90)
+			(at 153.6699 30.48 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4509,7 +4549,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 271.78 53.3399 90)
+			(at 156.2099 30.48 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4518,7 +4558,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 273.685 52.07 0)
+			(at 154.94 28.575 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4527,7 +4567,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 269.24 52.07 0)
+			(at 154.94 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4536,7 +4576,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 269.24 52.07 0)
+			(at 154.94 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4545,7 +4585,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 269.24 52.07 0)
+			(at 154.94 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4554,7 +4594,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 269.24 52.07 0)
+			(at 154.94 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4579,7 +4619,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 191.77 104.14 90)
+		(at 207.01 110.49 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4588,7 +4628,7 @@
 		(fields_autoplaced yes)
 		(uuid "6b41a7cf-838f-4186-9430-1b00139f0fa9")
 		(property "Reference" "D7"
-			(at 194.31 102.8699 90)
+			(at 205.7399 107.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4597,7 +4637,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 194.31 105.4099 90)
+			(at 208.2799 107.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4606,7 +4646,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 196.215 104.14 0)
+			(at 207.01 106.045 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4615,7 +4655,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 191.77 104.14 0)
+			(at 207.01 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4624,7 +4664,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 191.77 104.14 0)
+			(at 207.01 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4633,7 +4673,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 191.77 104.14 0)
+			(at 207.01 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4642,7 +4682,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 191.77 104.14 0)
+			(at 207.01 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4667,7 +4707,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 231.14 125.73 0)
+		(at 228.6 71.12 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4676,7 +4716,7 @@
 		(fields_autoplaced yes)
 		(uuid "79beac87-f31c-4121-aa46-a02facca517d")
 		(property "Reference" "SW8"
-			(at 231.14 118.11 0)
+			(at 220.98 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4684,15 +4724,15 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 231.14 120.65 0)
+			(at 223.52 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V1_Plated_1.00u"
-			(at 231.14 120.65 0)
+		(property "Footprint" "Keebio-Parts:SW_choc_v1+v2_HS_CPG135001S30_1u"
+			(at 223.52 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4701,7 +4741,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 231.14 120.65 0)
+			(at 223.52 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4710,7 +4750,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 231.14 125.73 0)
+			(at 228.6 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4735,7 +4775,7 @@
 	)
 	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
-		(at 194.31 45.72 0)
+		(at 148.59 107.95 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4744,7 +4784,7 @@
 		(fields_autoplaced yes)
 		(uuid "7dba91f0-ba7d-4be0-8ca6-2f71c497eac2")
 		(property "Reference" "SW10"
-			(at 194.31 35.56 0)
+			(at 138.43 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4752,7 +4792,7 @@
 			)
 		)
 		(property "Value" "RotaryEncoder_Switch"
-			(at 194.31 38.1 0)
+			(at 140.97 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4760,7 +4800,7 @@
 			)
 		)
 		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC12E-Switch_Vertical_H20mm"
-			(at 190.5 41.656 0)
+			(at 144.526 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4769,7 +4809,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 194.31 39.116 0)
+			(at 141.986 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4778,7 +4818,7 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 194.31 45.72 0)
+			(at 148.59 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4836,7 +4876,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprint-Library:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "SW-Adafruit:LED_SK6812MINI-E_REVERSE_MOUNT_3.2x2.8mm_P1.09mm"
 			(at 91.44 144.78 0)
 			(effects
 				(font
@@ -4887,192 +4927,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MCU_Module:RaspberryPi_Pico")
-		(at 66.04 59.69 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8633a0d6-65d7-4ed7-969d-bbbc029d45bb")
-		(property "Reference" "A1"
-			(at 68.1833 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RaspberryPi_Pico"
-			(at 68.1833 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Module:RaspberryPi_Pico_Common_Unspecified"
-			(at 66.04 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf"
-			(at 66.04 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Versatile and inexpensive microcontroller module powered by RP2040 dual-core Arm Cortex-M0+ processor up to 133 MHz, 264kB SRAM, 2MB QSPI flash; also supports Raspberry Pi Pico 2"
-			(at 66.04 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "6"
-			(uuid "67bebd55-6548-47bd-a6ba-8e149da29f84")
-		)
-		(pin "1"
-			(uuid "5c7efdcf-5636-4e7f-8867-200db8a45428")
-		)
-		(pin "19"
-			(uuid "45818547-5ce7-40a0-b9c2-324ea3245141")
-		)
-		(pin "2"
-			(uuid "ecc7669c-d1c2-4a3b-92f6-8c7c1f0cbea8")
-		)
-		(pin "5"
-			(uuid "3ff24a6d-7ad6-45ea-8c31-b5d09ba0bc57")
-		)
-		(pin "10"
-			(uuid "5b63248f-54bf-4632-acf0-4da8fe389735")
-		)
-		(pin "11"
-			(uuid "75f63d07-fc44-43ee-978c-358a43c51329")
-		)
-		(pin "37"
-			(uuid "c9ba8263-cd97-49b8-bcee-5e2ca66d6e7e")
-		)
-		(pin "30"
-			(uuid "3b1d275b-4489-4862-bbe5-2cb08b1ac414")
-		)
-		(pin "14"
-			(uuid "ec5d370c-7cfb-4cb6-860d-e61013bde396")
-		)
-		(pin "16"
-			(uuid "4412235c-5a68-4877-b294-c33e398cbb93")
-		)
-		(pin "9"
-			(uuid "59d71b98-0131-4495-98ea-b6d2ebb62805")
-		)
-		(pin "4"
-			(uuid "756266a5-ea40-4957-9cca-99faeb93c27a")
-		)
-		(pin "15"
-			(uuid "5f93a6fe-0fb4-4976-92d8-1f25eb5f775c")
-		)
-		(pin "7"
-			(uuid "21547e7f-617f-497a-8206-0ba6a6d0e82a")
-		)
-		(pin "17"
-			(uuid "e97bab67-487c-4b3c-b5e5-2e3b4c7282e5")
-		)
-		(pin "12"
-			(uuid "1e9a13f9-0b26-44bd-9875-a861a3ef4ec2")
-		)
-		(pin "29"
-			(uuid "5fecac80-2fcb-4ace-942b-6ec6b506e1fd")
-		)
-		(pin "39"
-			(uuid "488c298a-08b1-4540-88b8-2b9192bb0b1d")
-		)
-		(pin "8"
-			(uuid "a7d0855c-bae4-4228-806b-59ddb7e02be2")
-		)
-		(pin "36"
-			(uuid "06bc04e1-1c4f-439e-aef4-998987ec161d")
-		)
-		(pin "31"
-			(uuid "d5b02aa4-98e4-4730-bc32-5fd08e1c4149")
-		)
-		(pin "40"
-			(uuid "c31c6e47-eabe-4569-b9cd-f3ad579bfe48")
-		)
-		(pin "22"
-			(uuid "4aac7e7b-8ca5-4d06-8364-0afc21bf251e")
-		)
-		(pin "26"
-			(uuid "18186026-2169-48cd-a334-19e2ed471737")
-		)
-		(pin "34"
-			(uuid "c746e671-1be7-4be5-a895-0b903466c483")
-		)
-		(pin "28"
-			(uuid "076fd5f6-366f-43ef-b56c-7bff154e902f")
-		)
-		(pin "35"
-			(uuid "83b2b8cf-3b12-47c2-bc06-d2554e6be99a")
-		)
-		(pin "33"
-			(uuid "12cf37d1-278b-469b-a73d-386a4752b19c")
-		)
-		(pin "23"
-			(uuid "3f260a2e-f106-4090-bc5c-9ecda9e5f771")
-		)
-		(pin "20"
-			(uuid "275544c4-e6d9-402a-bc09-cfba78e147a6")
-		)
-		(pin "13"
-			(uuid "0dd9c215-51da-474b-be4d-c07da36b6125")
-		)
-		(pin "18"
-			(uuid "f055af87-dbec-42dc-893e-53b6c96d3e00")
-		)
-		(pin "38"
-			(uuid "d7732e7e-72d7-4f01-b4e9-53e51c779afb")
-		)
-		(pin "24"
-			(uuid "67b30d5c-0f41-4e3e-904e-e3a5ce1830f8")
-		)
-		(pin "3"
-			(uuid "7eca68a2-1cbd-43da-a082-8325c57b9d45")
-		)
-		(pin "21"
-			(uuid "3a63f367-b47b-4347-9cc1-8ff18caea452")
-		)
-		(pin "27"
-			(uuid "fb991eba-d4fb-450e-8d0a-e1780c742fa3")
-		)
-		(pin "25"
-			(uuid "a4d37958-59ba-4546-b48a-922ea988a8d5")
-		)
-		(pin "32"
-			(uuid "62d72243-39c3-4e2f-bea1-40173f530d76")
-		)
-		(instances
-			(project ""
-				(path "/66a1b4cd-96a0-4fcc-9f87-963f5195ea53"
-					(reference "A1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 259.08 78.74 90)
+		(at 181.61 43.18 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5081,7 +4937,7 @@
 		(fields_autoplaced yes)
 		(uuid "88795d45-3e2b-431d-b371-d4ef5d795e0a")
 		(property "Reference" "D6"
-			(at 261.62 77.4699 90)
+			(at 180.3399 40.64 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5090,7 +4946,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 261.62 80.0099 90)
+			(at 182.8799 40.64 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5099,7 +4955,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 263.525 78.74 0)
+			(at 181.61 38.735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5108,7 +4964,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 259.08 78.74 0)
+			(at 181.61 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5117,7 +4973,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 259.08 78.74 0)
+			(at 181.61 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5126,7 +4982,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 259.08 78.74 0)
+			(at 181.61 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5135,7 +4991,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 259.08 78.74 0)
+			(at 181.61 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5160,7 +5016,7 @@
 	)
 	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
-		(at 228.6 45.72 0)
+		(at 148.59 73.66 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5169,7 +5025,7 @@
 		(fields_autoplaced yes)
 		(uuid "9698098c-b7bf-4a1e-b516-86c878d303a0")
 		(property "Reference" "SW11"
-			(at 228.6 35.56 0)
+			(at 138.43 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5177,7 +5033,7 @@
 			)
 		)
 		(property "Value" "RotaryEncoder_Switch"
-			(at 228.6 38.1 0)
+			(at 140.97 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5185,7 +5041,7 @@
 			)
 		)
 		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC12E-Switch_Vertical_H20mm"
-			(at 224.79 41.656 0)
+			(at 144.526 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5194,7 +5050,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 228.6 39.116 0)
+			(at 141.986 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5203,7 +5059,7 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 228.6 45.72 0)
+			(at 148.59 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5237,7 +5093,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 196.85 125.73 0)
+		(at 228.6 105.41 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5246,7 +5102,7 @@
 		(fields_autoplaced yes)
 		(uuid "a5d3de94-9c88-4306-b8ac-967b27b9f913")
 		(property "Reference" "SW7"
-			(at 196.85 118.11 0)
+			(at 220.98 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5254,15 +5110,15 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 196.85 120.65 0)
+			(at 223.52 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V1_Plated_1.00u"
-			(at 196.85 120.65 0)
+		(property "Footprint" "Keebio-Parts:SW_choc_v1+v2_HS_CPG135001S30_1u"
+			(at 223.52 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5271,7 +5127,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 196.85 120.65 0)
+			(at 223.52 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5280,7 +5136,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 196.85 125.73 0)
+			(at 228.6 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5305,7 +5161,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 231.14 100.33 0)
+		(at 203.2 71.12 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5314,7 +5170,7 @@
 		(fields_autoplaced yes)
 		(uuid "acdbc1e2-8678-4032-bfc3-af172a2463bf")
 		(property "Reference" "SW5"
-			(at 231.14 92.71 0)
+			(at 195.58 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5322,15 +5178,15 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 231.14 95.25 0)
+			(at 198.12 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V1_Plated_1.00u"
-			(at 231.14 95.25 0)
+		(property "Footprint" "Keebio-Parts:SW_choc_v1+v2_HS_CPG135001S30_1u"
+			(at 198.12 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5339,7 +5195,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 231.14 95.25 0)
+			(at 198.12 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5348,7 +5204,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 231.14 100.33 0)
+			(at 203.2 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5373,7 +5229,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 231.14 74.93 0)
+		(at 177.8 71.12 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5382,7 +5238,7 @@
 		(fields_autoplaced yes)
 		(uuid "b076a89a-307a-4004-b96b-210daeae77e0")
 		(property "Reference" "SW2"
-			(at 231.14 67.31 0)
+			(at 170.18 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5390,15 +5246,15 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 231.14 69.85 0)
+			(at 172.72 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V1_Plated_1.00u"
-			(at 231.14 69.85 0)
+		(property "Footprint" "Keebio-Parts:SW_choc_v1+v2_HS_CPG135001S30_1u"
+			(at 172.72 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5407,7 +5263,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 231.14 69.85 0)
+			(at 172.72 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5416,7 +5272,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 231.14 74.93 0)
+			(at 177.8 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5441,7 +5297,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 191.77 78.74 90)
+		(at 181.61 110.49 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5450,7 +5306,7 @@
 		(fields_autoplaced yes)
 		(uuid "b193a96e-89b5-4def-9797-44a16c9bd9c8")
 		(property "Reference" "D4"
-			(at 194.31 77.4699 90)
+			(at 180.3399 107.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5459,7 +5315,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 194.31 80.0099 90)
+			(at 182.8799 107.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5468,7 +5324,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 196.215 78.74 0)
+			(at 181.61 106.045 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5477,7 +5333,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 191.77 78.74 0)
+			(at 181.61 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5486,7 +5342,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 191.77 78.74 0)
+			(at 181.61 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5495,7 +5351,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 191.77 78.74 0)
+			(at 181.61 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5504,7 +5360,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 191.77 78.74 0)
+			(at 181.61 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5529,7 +5385,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 264.16 74.93 0)
+		(at 177.8 38.1 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5538,7 +5394,7 @@
 		(fields_autoplaced yes)
 		(uuid "b3637fa2-f5b7-44f9-8cb9-361ce6d6f846")
 		(property "Reference" "SW3"
-			(at 264.16 67.31 0)
+			(at 170.18 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5546,15 +5402,15 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 264.16 69.85 0)
+			(at 172.72 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V1_Plated_1.00u"
-			(at 264.16 69.85 0)
+		(property "Footprint" "Keebio-Parts:SW_choc_v1+v2_HS_CPG135001S30_1u"
+			(at 172.72 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5563,7 +5419,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 264.16 69.85 0)
+			(at 172.72 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5572,7 +5428,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 264.16 74.93 0)
+			(at 177.8 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5621,7 +5477,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprint-Library:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "SW-Adafruit:LED_SK6812MINI-E_REVERSE_MOUNT_3.2x2.8mm_P1.09mm"
 			(at 48.26 144.78 0)
 			(effects
 				(font
@@ -5697,7 +5553,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprint-Library:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "SW-Adafruit:LED_SK6812MINI-E_REVERSE_MOUNT_3.2x2.8mm_P1.09mm"
 			(at 48.26 167.64 0)
 			(effects
 				(font
@@ -5773,7 +5629,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprint-Library:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "SW-Adafruit:LED_SK6812MINI-E_REVERSE_MOUNT_3.2x2.8mm_P1.09mm"
 			(at 69.85 167.64 0)
 			(effects
 				(font
@@ -5849,7 +5705,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprint-Library:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "SW-Adafruit:LED_SK6812MINI-E_REVERSE_MOUNT_3.2x2.8mm_P1.09mm"
 			(at 69.85 189.23 0)
 			(effects
 				(font
@@ -5901,7 +5757,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 196.85 100.33 0)
+		(at 203.2 105.41 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5910,7 +5766,7 @@
 		(fields_autoplaced yes)
 		(uuid "c8ac25da-dfa3-4d09-82e3-73df627d6edb")
 		(property "Reference" "SW4"
-			(at 196.85 92.71 0)
+			(at 195.58 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5918,15 +5774,15 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 196.85 95.25 0)
+			(at 198.12 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V1_Plated_1.00u"
-			(at 196.85 95.25 0)
+		(property "Footprint" "Keebio-Parts:SW_choc_v1+v2_HS_CPG135001S30_1u"
+			(at 198.12 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5935,7 +5791,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 196.85 95.25 0)
+			(at 198.12 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5944,7 +5800,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 196.85 100.33 0)
+			(at 203.2 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5969,7 +5825,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 196.85 74.93 0)
+		(at 177.8 105.41 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5978,7 +5834,7 @@
 		(fields_autoplaced yes)
 		(uuid "d160b77f-7873-447a-ba16-7c7fb5e53748")
 		(property "Reference" "SW1"
-			(at 196.85 67.31 0)
+			(at 170.18 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5986,15 +5842,15 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 196.85 69.85 0)
+			(at 172.72 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V1_Plated_1.00u"
-			(at 196.85 69.85 0)
+		(property "Footprint" "Keebio-Parts:SW_choc_v1+v2_HS_CPG135001S30_1u"
+			(at 172.72 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6003,7 +5859,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 196.85 69.85 0)
+			(at 172.72 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6012,7 +5868,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 196.85 74.93 0)
+			(at 177.8 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6061,7 +5917,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprint-Library:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "SW-Adafruit:LED_SK6812MINI-E_REVERSE_MOUNT_3.2x2.8mm_P1.09mm"
 			(at 48.26 189.23 0)
 			(effects
 				(font
@@ -6113,7 +5969,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 226.06 129.54 90)
+		(at 232.41 76.2 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6122,7 +5978,7 @@
 		(fields_autoplaced yes)
 		(uuid "ecfe3195-e2c0-46a6-90e9-a2830ec6bf28")
 		(property "Reference" "D11"
-			(at 228.6 128.2699 90)
+			(at 231.1399 73.66 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6131,7 +5987,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 228.6 130.8099 90)
+			(at 233.6799 73.66 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6140,7 +5996,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 230.505 129.54 0)
+			(at 232.41 71.755 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6149,7 +6005,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 226.06 129.54 0)
+			(at 232.41 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6158,7 +6014,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 226.06 129.54 0)
+			(at 232.41 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6167,7 +6023,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 226.06 129.54 0)
+			(at 232.41 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6176,7 +6032,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 226.06 129.54 0)
+			(at 232.41 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6201,7 +6057,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 259.08 104.14 90)
+		(at 207.01 43.18 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6210,7 +6066,7 @@
 		(fields_autoplaced yes)
 		(uuid "ed8b024f-30ca-4502-b49f-608a3373d1ad")
 		(property "Reference" "D9"
-			(at 261.62 102.8699 90)
+			(at 205.7399 40.64 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6219,7 +6075,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 261.62 105.4099 90)
+			(at 208.2799 40.64 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6228,7 +6084,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 263.525 104.14 0)
+			(at 207.01 38.735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6237,7 +6093,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 259.08 104.14 0)
+			(at 207.01 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6246,7 +6102,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 259.08 104.14 0)
+			(at 207.01 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6255,7 +6111,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 259.08 104.14 0)
+			(at 207.01 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6264,7 +6120,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 259.08 104.14 0)
+			(at 207.01 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6289,7 +6145,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 264.16 100.33 0)
+		(at 203.2 38.1 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6298,7 +6154,7 @@
 		(fields_autoplaced yes)
 		(uuid "f0cad2ab-5eb0-4809-af51-4b5675d9af79")
 		(property "Reference" "SW6"
-			(at 264.16 92.71 0)
+			(at 195.58 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6306,15 +6162,15 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 264.16 95.25 0)
+			(at 198.12 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V1_Plated_1.00u"
-			(at 264.16 95.25 0)
+		(property "Footprint" "Keebio-Parts:SW_choc_v1+v2_HS_CPG135001S30_1u"
+			(at 198.12 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6323,7 +6179,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 264.16 95.25 0)
+			(at 198.12 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6332,7 +6188,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 264.16 100.33 0)
+			(at 203.2 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6357,7 +6213,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 201.93 52.07 90)
+		(at 154.94 100.33 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6366,7 +6222,7 @@
 		(fields_autoplaced yes)
 		(uuid "f22cc6a5-84d0-4ce4-ad4b-824cb713316f")
 		(property "Reference" "D1"
-			(at 204.47 50.7999 90)
+			(at 153.6699 97.79 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6375,7 +6231,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 204.47 53.3399 90)
+			(at 156.2099 97.79 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6384,7 +6240,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 206.375 52.07 0)
+			(at 154.94 95.885 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6393,7 +6249,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 201.93 52.07 0)
+			(at 154.94 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6402,7 +6258,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 201.93 52.07 0)
+			(at 154.94 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6411,7 +6267,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 201.93 52.07 0)
+			(at 154.94 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6420,7 +6276,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 201.93 52.07 0)
+			(at 154.94 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6444,8 +6300,148 @@
 		)
 	)
 	(symbol
+		(lib_id "SW-Adafruit:KB2040-5302")
+		(at 81.28 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f54155f8-9494-4265-9fef-c082cc53ffb3")
+		(property "Reference" "A1"
+			(at 81.28 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 81.28 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-26_W15.24mm_Socket"
+			(at 81.28 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://learn.adafruit.com/adafruit-kb2040/pinouts"
+			(at 79.248 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 81.28 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "14"
+			(uuid "9841b26b-8cfb-4e85-a98a-5a4ba514c901")
+		)
+		(pin "23"
+			(uuid "d8ba882c-2f47-4f55-acc8-72dc3b8b24c9")
+		)
+		(pin "24"
+			(uuid "60211b26-08d7-43b3-a780-7f14f5d092bb")
+		)
+		(pin "4"
+			(uuid "b5bf67db-61f3-4cbe-968c-76b2aa477fda")
+		)
+		(pin "10"
+			(uuid "c742e991-e59d-4604-91c1-87d6e9d052c4")
+		)
+		(pin "16"
+			(uuid "121304cb-d5c2-4c98-a29c-05195cd5dcbd")
+		)
+		(pin "11"
+			(uuid "3d80cdf6-739c-4e5a-b50b-a518c46afe6e")
+		)
+		(pin "3"
+			(uuid "54df4837-7e9a-4aa7-be13-1652bbb4ffc0")
+		)
+		(pin "15"
+			(uuid "50f16d66-65e9-41d1-ba9d-f3f63ec63b7d")
+		)
+		(pin "13"
+			(uuid "5162b795-35e9-4543-9d25-bf1a53496061")
+		)
+		(pin "22"
+			(uuid "6a0adbe6-d37c-473e-9377-b33502eaa973")
+		)
+		(pin "2"
+			(uuid "e7d2d4b5-205c-41f6-8b5d-64f2e2a36b89")
+		)
+		(pin "9"
+			(uuid "b0ccde31-fd71-4f6d-8a6f-8068a0322cd2")
+		)
+		(pin "20"
+			(uuid "66eb93e5-cb74-4c7b-8ca7-680a9704a412")
+		)
+		(pin "12"
+			(uuid "be25971d-758a-4f72-a6cd-41471efbc316")
+		)
+		(pin "6"
+			(uuid "64c099c6-7895-4591-9bed-1804b130ef53")
+		)
+		(pin "7"
+			(uuid "5ead32a1-3561-4d01-9c8d-9203145fa709")
+		)
+		(pin "1"
+			(uuid "d58ffc71-a529-459c-a00b-628c977c4da7")
+		)
+		(pin "25"
+			(uuid "fb0d2629-a5bc-4262-ae02-27e1ef694d10")
+		)
+		(pin "17"
+			(uuid "b580baee-bdfe-4bc0-8736-2d90de1ec6c0")
+		)
+		(pin "18"
+			(uuid "7912728b-6ad1-4f3f-9ece-998c98a4bfc5")
+		)
+		(pin "26"
+			(uuid "c8fd958e-0098-4e36-87a2-437ab6caa316")
+		)
+		(pin "19"
+			(uuid "4785ed77-4b65-4caf-ac4d-c4cb19c9be52")
+		)
+		(pin "5"
+			(uuid "7610beca-a013-49fc-a70b-20f50d114cf2")
+		)
+		(pin "8"
+			(uuid "35892993-30c2-4573-963a-a44192e359fa")
+		)
+		(pin "21"
+			(uuid "1bb70d5a-584a-44bc-bbfe-d63f277b6c07")
+		)
+		(instances
+			(project ""
+				(path "/66a1b4cd-96a0-4fcc-9f87-963f5195ea53"
+					(reference "A1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 259.08 129.54 90)
+		(at 232.41 43.18 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6454,7 +6450,7 @@
 		(fields_autoplaced yes)
 		(uuid "f7c459d0-5ada-4cdb-af7c-8d9bbde76a66")
 		(property "Reference" "D12"
-			(at 261.62 128.2699 90)
+			(at 231.1399 40.64 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6463,7 +6459,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 261.62 130.8099 90)
+			(at 233.6799 40.64 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6472,7 +6468,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 263.525 129.54 0)
+			(at 232.41 38.735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6481,7 +6477,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 259.08 129.54 0)
+			(at 232.41 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6490,7 +6486,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 259.08 129.54 0)
+			(at 232.41 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6499,7 +6495,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 259.08 129.54 0)
+			(at 232.41 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6508,7 +6504,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 259.08 129.54 0)
+			(at 232.41 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)

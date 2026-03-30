@@ -7,3 +7,6 @@
 [submodule "Keebio-Parts.pretty"]
 	path = Keebio-Parts.pretty
 	url = git@github.com:keebio/Keebio-Parts.pretty.git
+[submodule "KiCAD-Libraries"]
+	path = KiCAD-Libraries
+	url = https://github.com/sww1235/KiCAD-Libraries.git
