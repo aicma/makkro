@@ -1,0 +1,71 @@
+{
+    "manufacturer": "Custom",
+    "keyboard_name": "makkro",
+    "maintainer": "custom",
+    "bootloader": "rp2040",
+    "processor": "RP2040",
+    "usb": {
+        "device_version": "1.0.0",
+        "pid": "0x0001",
+        "vid": "0xFEED"
+    },
+    "features": {
+        "encoder": true,
+        "rgb_matrix": true
+    },
+    "matrix_pins": {
+        "cols": ["GP8", "GP9", "GP10"],
+        "rows": ["GP4", "GP5", "GP6", "GP7"]
+    },
+    "diode_direction": "COL2ROW",
+    "encoder": {
+        "rotary": [
+            {"pin_a": "GP0", "pin_b": "GP1"},
+            {"pin_a": "GP2", "pin_b": "GP3"},
+            {"pin_a": "GP26", "pin_b": "GP27"}
+        ]
+    },
+    "rgb_matrix": {
+        "driver": "ws2812",
+        "led_count": 9,
+        "max_brightness": 150,
+        "animations": {
+            "breathing": true,
+            "rainbow_moving_chevron": true,
+            "solid_color": true,
+            "solid_reactive_simple": true
+        },
+        "layout": [
+            {"matrix": [0, 0], "x":   0, "y":   0, "flags": 4},
+            {"matrix": [0, 1], "x": 112, "y":   0, "flags": 4},
+            {"matrix": [0, 2], "x": 224, "y":   0, "flags": 4},
+            {"matrix": [1, 0], "x":   0, "y": 112, "flags": 4},
+            {"matrix": [1, 1], "x": 112, "y": 112, "flags": 4},
+            {"matrix": [1, 2], "x": 224, "y": 112, "flags": 4},
+            {"matrix": [2, 0], "x":   0, "y": 224, "flags": 4},
+            {"matrix": [2, 1], "x": 112, "y": 224, "flags": 4},
+            {"matrix": [2, 2], "x": 224, "y": 224, "flags": 4}
+        ]
+    },
+    "ws2812": {
+        "pin": "GP28"
+    },
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                {"label": "K00", "matrix": [0, 0], "x": 0, "y": 0},
+                {"label": "K01", "matrix": [0, 1], "x": 1, "y": 0},
+                {"label": "K02", "matrix": [0, 2], "x": 2, "y": 0},
+                {"label": "K10", "matrix": [1, 0], "x": 0, "y": 1},
+                {"label": "K11", "matrix": [1, 1], "x": 1, "y": 1},
+                {"label": "K12", "matrix": [1, 2], "x": 2, "y": 1},
+                {"label": "K20", "matrix": [2, 0], "x": 0, "y": 2},
+                {"label": "K21", "matrix": [2, 1], "x": 1, "y": 2},
+                {"label": "K22", "matrix": [2, 2], "x": 2, "y": 2},
+                {"label": "ENC1_SW", "matrix": [3, 0], "x": 0, "y": 3},
+                {"label": "ENC2_SW", "matrix": [3, 1], "x": 1, "y": 3},
+                {"label": "ENC3_SW", "matrix": [3, 2], "x": 2, "y": 3}
+            ]
+        }
+    }
+}
